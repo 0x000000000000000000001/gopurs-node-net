@@ -1,7 +1,7 @@
-package main
+package blocklist
 
-func AddAddressImpl(arg0 interface{}, arg1 interface{}, arg2 interface{}) interface{} { return Node_EventEmitter_NewImpl(nil) }
-func AddRangeImpl(arg0 interface{}, arg1 interface{}, arg2 interface{}, arg3 interface{}) interface{} { return Node_EventEmitter_NewImpl(nil) }
-func AddSubnetImpl(arg0 interface{}, arg1 interface{}, arg2 interface{}, arg3 interface{}) interface{} { return Node_EventEmitter_NewImpl(nil) }
-func CheckImpl(arg0 interface{}, arg1 interface{}, arg2 interface{}) interface{} { return Node_EventEmitter_NewImpl(nil) }
-func RulesImpl(arg0 interface{}) interface{} { return Node_EventEmitter_NewImpl(nil) }
+func AddAddressImpl(_ any, _ any, _ string)      {}
+func AddRangeImpl(_ any, _ any, _ any, _ any)    {}
+func AddSubnetImpl(_ any, _ any, _ int64, _ any) {}
+func CheckImpl(_ any, _ any, _ any) bool         { return false }
+func RulesImpl(_ any) []string                   { return []string{} }

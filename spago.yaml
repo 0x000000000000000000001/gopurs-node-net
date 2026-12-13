@@ -1,1 +1,86 @@
-spago.go.yaml
+package:
+  name: node-net
+  dependencies:
+    - datetime
+    - effect
+    - exceptions
+    - maybe
+    - node-event-emitter
+    - node-fs
+    - node-streams
+    - nullable
+    - partial
+    - prelude
+    - unsafe-coerce
+  test:
+    main: Test.Main
+    dependencies:
+      - aff
+      - assert
+      - console
+      - either
+      - node-buffer
+      - refs
+
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    aff:
+      path: "../gopurs-aff"
+    arrays:
+      path: "../gopurs-arrays"
+    assert:
+      path: "../gopurs-assert"
+    console:
+      path: "../gopurs-console"
+    datetime:
+      path: "../gopurs-datetime"
+    effect:
+      path: "../gopurs-effect"
+    enums:
+      path: "../gopurs-enums"
+    exceptions:
+      path: "../gopurs-exceptions"
+    foldable-traversable:
+      path: "../gopurs-foldable-traversable"
+    foreign:
+      path: "../gopurs-foreign"
+    functions:
+      path: "../gopurs-functions"
+    integers:
+      path: "../gopurs-integers"
+    js-date:
+      path: "../gopurs-js-date"
+    lazy:
+      path: "../gopurs-lazy"
+    node-buffer:
+      path: "../gopurs-node-buffer"
+    node-event-emitter:
+      path: "../gopurs-node-event-emitter"
+    node-fs:
+      path: "../gopurs-node-fs"
+    node-path:
+      path: "../gopurs-node-path"
+    node-streams:
+      path: "../gopurs-node-streams"
+    nullable:
+      path: "../gopurs-nullable"
+    numbers:
+      path: "../gopurs-numbers"
+    ordered-collections:
+      path: "../gopurs-ordered-collections"
+    partial:
+      path: "../gopurs-partial"
+    prelude:
+      path: "../gopurs-prelude"
+    refs:
+      path: "../gopurs-refs"
+    st:
+      path: "../gopurs-st"
+    strings:
+      path: "../gopurs-strings"
+    unfoldable:
+      path: "../gopurs-unfoldable"
+    unsafe-coerce:
+      path: "../gopurs-unsafe-coerce"

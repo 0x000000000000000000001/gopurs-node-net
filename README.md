@@ -1,26 +1,28 @@
 # gopurs-node-net
 
+Go adaptation of the `Node.Net` PureScript library (`purescript-node-net`).
+The public API is in `src/Node/`; the sibling `.go` files supply the Go FFI
+backed by Go's `net` and `net/netip` packages, and the `.js` files keep
+JavaScript FFI parity.
+
 ## Local Go development
 
 This checkout is part of the gopurs library family. Use the
 [local Go development guide](../gopurs/README.md#develop-one-library-locally)
-for toolchain setup, sibling dependencies, Spago configuration and Go commands.
-The existing npm, Bower and Dhall commands below retain their JavaScript or
-upstream roles.
+for toolchain setup, sibling dependencies, Spago configuration (`spago.yaml`),
+and Go commands. Run the PureScript test suite (`Test.Main`) with:
 
-
-[![Latest release](http://img.shields.io/github/release/purescript-node/purescript-node-net.svg)](https://github.com/purescript-node/purescript-node-net/releases)
-[![Build status](https://github.com/purescript-node/purescript-node-net/workflows/CI/badge.svg?branch=master)](https://github.com/purescript-node/purescript-node-net/actions?query=workflow%3ACI+branch%3Amaster)
-[![Pursuit](https://pursuit.purescript.org/packages/purescript-node-net/badge)](https://pursuit.purescript.org/packages/purescript-node-net)
-
-A wrapper for Node's net API.
-
-## Installation
-
+```sh
+./bin/test
+./bin/test --dev
 ```
-spago install node-net
-```
+
+## Overview
+
+Provides bindings for Node's [`net`](https://nodejs.org/api/net.html) API,
+including TCP and IPC servers, sockets, socket addresses, and IP validation
+helpers (`isIP`, `isIPv4`, `isIPv6`).
 
 ## Documentation
 
-Module documentation is [published on Pursuit](http://pursuit.purescript.org/packages/purescript-node-net).
+Module documentation is [published on Pursuit](https://pursuit.purescript.org/packages/purescript-node-net).
